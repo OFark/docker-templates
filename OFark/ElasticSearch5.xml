@@ -52,6 +52,6 @@
     </Volume>
   </Data>
   <WebUI>http://[IP]:[PORT:9200]/</WebUI>
-  <Icon>https://www.elastic.co/static/images/elastic-logo-200.png</Icon>
+  <Icon>https://raw.githubusercontent.com/OFark/docker-templates/master/images/elasticsearch5-icon.png</Icon>
   <ExtraParams>--ulimit nofile=262144:262144</ExtraParams>
 </Containers>
